@@ -31,4 +31,4 @@ jobs:
         with:
           context: .
           push: ${{ github.ref == 'refs/heads/main' && github.event_name == 'push' }}
-          tags: ghcr.io/${{ github.repository }}:latest
+          tags: ghcr.io/todolists:latest
